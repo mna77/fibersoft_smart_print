@@ -1,0 +1,177 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:theme_name",
+ "creation": "2026-12-06 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "theme_name",
+  "is_default",
+  "sb_c",
+  "primary_color",
+  "accent_color",
+  "text_color",
+  "cb_1",
+  "muted_color",
+  "border_color",
+  "cb_2",
+  "table_header_bg",
+  "table_header_color",
+  "zebra_color",
+  "sb_t",
+  "font_family",
+  "heading_font_family",
+  "cb_3",
+  "base_font_size"
+ ],
+ "fields": [
+  {
+   "fieldname": "theme_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Theme Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Default Theme"
+  },
+  {
+   "fieldname": "sb_c",
+   "fieldtype": "Section Break",
+   "label": "Colours"
+  },
+  {
+   "default": "#1f4e79",
+   "fieldname": "primary_color",
+   "fieldtype": "Color",
+   "label": "Primary Colour"
+  },
+  {
+   "default": "#2e86de",
+   "fieldname": "accent_color",
+   "fieldtype": "Color",
+   "label": "Accent Colour"
+  },
+  {
+   "default": "#1f2933",
+   "fieldname": "text_color",
+   "fieldtype": "Color",
+   "label": "Text Colour"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "#6b7280",
+   "fieldname": "muted_color",
+   "fieldtype": "Color",
+   "label": "Muted Text Colour"
+  },
+  {
+   "default": "#d1d5db",
+   "fieldname": "border_color",
+   "fieldtype": "Color",
+   "label": "Border Colour"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "#1f4e79",
+   "fieldname": "table_header_bg",
+   "fieldtype": "Color",
+   "label": "Table Header Background"
+  },
+  {
+   "default": "#ffffff",
+   "fieldname": "table_header_color",
+   "fieldtype": "Color",
+   "label": "Table Header Text"
+  },
+  {
+   "default": "#f5f7fa",
+   "fieldname": "zebra_color",
+   "fieldtype": "Color",
+   "label": "Alternate Row Colour"
+  },
+  {
+   "fieldname": "sb_t",
+   "fieldtype": "Section Break",
+   "label": "Typography"
+  },
+  {
+   "default": "Helvetica, Arial, sans-serif",
+   "fieldname": "font_family",
+   "fieldtype": "Data",
+   "label": "Body Font"
+  },
+  {
+   "default": "Helvetica, Arial, sans-serif",
+   "fieldname": "heading_font_family",
+   "fieldtype": "Data",
+   "label": "Heading Font"
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "9.5",
+   "fieldname": "base_font_size",
+   "fieldtype": "Float",
+   "label": "Base Font Size (pt)"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-06 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Smart Print",
+ "name": "Smart Print Theme",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Smart Print Designer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Desk User",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

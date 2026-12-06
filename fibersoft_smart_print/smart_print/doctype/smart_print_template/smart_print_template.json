@@ -1,0 +1,272 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:template_name",
+ "creation": "2026-12-06 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "template_name",
+  "doc_type",
+  "category",
+  "cb_1",
+  "for_company",
+  "visibility",
+  "is_default",
+  "disabled",
+  "sb_page",
+  "paper_size",
+  "orientation",
+  "page_width",
+  "page_height",
+  "cb_2",
+  "margin_top",
+  "margin_bottom",
+  "margin_left",
+  "margin_right",
+  "cb_3",
+  "direction",
+  "theme",
+  "sb_pub",
+  "print_format",
+  "version",
+  "cb_4",
+  "source_library_key",
+  "description",
+  "sb_design",
+  "design_json"
+ ],
+ "fields": [
+  {
+   "bold": 1,
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Template Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Document Type",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "default": "Custom",
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Category",
+   "options": "Modern Professional\nCorporate\nMinimal\nElegant\nPremium\nClassic\nCompact\nRetail\nManufacturing\nFinancial\nCustom"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Leave empty to make the template available for every company",
+   "fieldname": "for_company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "default": "Shared",
+   "description": "Private templates are visible only to their owner and System Managers",
+   "fieldname": "visibility",
+   "fieldtype": "Select",
+   "label": "Visibility",
+   "options": "Shared\nPrivate"
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Default for this Document Type"
+  },
+  {
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "fieldname": "sb_page",
+   "fieldtype": "Section Break",
+   "label": "Page Setup"
+  },
+  {
+   "default": "A4",
+   "fieldname": "paper_size",
+   "fieldtype": "Select",
+   "label": "Paper Size",
+   "options": "A4\nA5\nA3\nLetter\nLegal\nCustom"
+  },
+  {
+   "default": "Portrait",
+   "fieldname": "orientation",
+   "fieldtype": "Select",
+   "label": "Orientation",
+   "options": "Portrait\nLandscape"
+  },
+  {
+   "depends_on": "eval:doc.paper_size=='Custom'",
+   "fieldname": "page_width",
+   "fieldtype": "Float",
+   "label": "Page Width (mm)"
+  },
+  {
+   "depends_on": "eval:doc.paper_size=='Custom'",
+   "fieldname": "page_height",
+   "fieldtype": "Float",
+   "label": "Page Height (mm)"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_top",
+   "fieldtype": "Float",
+   "label": "Margin Top (mm)"
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_bottom",
+   "fieldtype": "Float",
+   "label": "Margin Bottom (mm)"
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_left",
+   "fieldtype": "Float",
+   "label": "Margin Left (mm)"
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_right",
+   "fieldtype": "Float",
+   "label": "Margin Right (mm)"
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "LTR",
+   "fieldname": "direction",
+   "fieldtype": "Select",
+   "label": "Text Direction",
+   "options": "LTR\nRTL"
+  },
+  {
+   "fieldname": "theme",
+   "fieldtype": "Link",
+   "label": "Theme",
+   "options": "Smart Print Theme"
+  },
+  {
+   "fieldname": "sb_pub",
+   "fieldtype": "Section Break",
+   "label": "Publishing"
+  },
+  {
+   "description": "Kept in sync automatically. Select this format in the standard Print menu.",
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "label": "Linked Print Format",
+   "options": "Print Format",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "version",
+   "fieldtype": "Int",
+   "label": "Version",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "source_library_key",
+   "fieldtype": "Data",
+   "label": "Created From Library Template",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_design",
+   "fieldtype": "Section Break",
+   "label": "Design"
+  },
+  {
+   "description": "Edit the design in Smart Print Studio",
+   "fieldname": "design_json",
+   "fieldtype": "Code",
+   "label": "Design (JSON)",
+   "options": "JSON",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-06 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Smart Print",
+ "name": "Smart Print Template",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Smart Print Designer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Desk User",
+   "share": 1
+  }
+ ],
+ "search_fields": "doc_type,category",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "template_name",
+ "track_changes": 1
+}
